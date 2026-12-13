@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/c:\\Users\\hp 830 G3\\CODE-ENTA\\TP4 BI\\ex.aux": true,
+        "**/c:\\Users\\hp 830 G3\\CODE-ENTA\\TP4 BI\\ex.log": true,
+        "**/c:\\Users\\hp 830 G3\\CODE-ENTA\\TP4 BI\\ex.gz": true,
+        "**/c:\\Users\\hp 830 G3\\CODE-ENTA\\TP4 BI\\ex.out": true
+    }
+}
