@@ -1,0 +1,4 @@
+678998,rif,ytrew,lower,moyenne,en cours
+345678,anas,hight,tre,élevée,résolu
+4567,hamza,large,tre,faible,ouvert
+12,hamza,large,tre,faible,ouvert
